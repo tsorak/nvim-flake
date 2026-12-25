@@ -1,0 +1,1 @@
+require("nvimflake.theme").load()

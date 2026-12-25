@@ -1,0 +1,4 @@
+result
+result-*
+# local symlink to the original NvChad config, reference only
+base-config
